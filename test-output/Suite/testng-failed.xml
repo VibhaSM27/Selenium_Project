@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [Suite]" guice-stage="DEVELOPMENT">
+  <test thread-count="5" name="ChromeTest(failed)">
+    <parameter name="Browser" value="Chrome"/>
+    <groups>
+      <run>
+        <include name="Positive"/>
+      </run>
+    </groups>
+    <classes>
+      <class name="selenium.TestNG.Groups_Depends">
+        <methods>
+          <include name="valid_login"/>
+        </methods>
+      </class> <!-- selenium.TestNG.Groups_Depends -->
+    </classes>
+  </test> <!-- ChromeTest(failed) -->
+</suite> <!-- Failed suite [Suite] -->

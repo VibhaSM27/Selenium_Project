@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+
+<suite name="Suite" thread-count="5">
+
+<test thread-count="5" name="ChromeTest">
+ <parameter name="Browser" value="Chrome"/>
+ <groups>
+ <run>
+ <!--  <exclude name="Positive"></exclude></run> -->
+ <include name="Positive"></include></run>
+ </groups>
+ <classes>
+            <class name="selenium.TestNG.Groups"/>
+        </classes>
+<!--  
+    <test name="Test" thread-count="5">
+        <parameter name="Browser" value="Chrome"/>
+        <classes>
+            <class name="selenium.TestNG.Parameterization"/>
+        </classes>
+    </test>
+
+    <test name="Test2" thread-count="5">
+        <parameter name="Browser" value="Edge"/>
+        <classes>
+            <class name="selenium.TestNG.Parameter"/>
+        </classes>
+    </test>
+    
+     <test name="Test3" thread-count="5">
+        <parameter name="Browser" value=""/>
+        <classes>
+            <class name="selenium.TestNG.Parameter"/>
+        </classes>
+        -->
+    </test>
+
+</suite>
